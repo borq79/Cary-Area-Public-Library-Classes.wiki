@@ -4,6 +4,11 @@ Welcome to the Cary Area Public Library Arduino Project! This is where all infor
 
 The goal of this course, offered by the Cary Area Public Library, is to provide an introduction to the concept and application of microcontrollers, specifically the Arduino class of microcontrollers. It should be noted that the Cary Area Public Library is only responsible for providing the classroom and Arduino kits. The instruction and course material is provided by Ryan Brock, a Cary resident. Ryan is a volunteer and not an employee of the Library. Any views or opinions, etc. of Ryan Brock's do not necessary reflect the views and opinions of the Library.
 
+## Parts List
+* [Arduino Uno Rev 3](http://www.amazon.com/gp/product/B008GRTSV6?psc=1&redirect=true&ref_=oh_aui_search_detailpage)
+* [Ethernet W5100 Sheild](http://www.amazon.com/gp/product/B00AXVX5D0?psc=1&redirect=true&ref_=oh_aui_search_detailpage)
+* [DHT11 Keyes Board](http://www.dxsoul.com/product/arduino-digital-temperature-humidity-sensor-module-901121350#.VosnjJMrLfC)
+
 ## What is an Arduino
 Arudino is an Open Source prototyping microcontroller. The Arduino Uno (that we will use in this course) is based on the [ATmega328P](http://www.atmel.com/Images/doc8161.pdf). The Arduino is an 8-bit, 16 MHz, microcontroller that has 14 digital IO pins (6 can be PWM outputs), 6 analog inputs, USB, and a reset button. The Arduino is programmed using the [Arduino Programming Language](https://www.arduino.cc/en/Reference/HomePage) (based on Wiring). 
 
@@ -30,11 +35,18 @@ The Arduino is a microcontroller and not a microprocessor, but what does that me
 ## Loops and Conditionals
 
 ## The DHT11 Temperature and Humidity Sensor
+[DHT11 Example Code on Github](https://github.com/adafruit/DHT-sensor-library/blob/master/examples/DHTtester/DHTtester.ino)
+
+***
+
+![DHT11 Wiring to the Arduino](https://chioszrobots.files.wordpress.com/2013/07/temperature-humidity-arduino-chiosz1.jpg?w=593)
 
 ## The W5100 Ethernet Shield
+* [Arduino Ethernet Library](https://www.arduino.cc/en/Reference/Ethernet)
+* [Example HTTP Request](https://www.arduino.cc/en/Tutorial/WebClient)
 
 ## Connecting to Twitter
-http://arduino-tweet.appspot.com/
-
+[Arduino Twitter Application](http://arduino-tweet.appspot.com/)
 
 ## Putting it All Together
+[Arduino String Library](https://www.arduino.cc/en/Reference/StringObject)
