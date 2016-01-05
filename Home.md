@@ -6,7 +6,7 @@ The goal of this course, offered by the Cary Area Public Library, is to provide 
 
 ## Parts List
 * [Arduino Uno Rev 3](http://www.amazon.com/gp/product/B008GRTSV6?psc=1&redirect=true&ref_=oh_aui_search_detailpage)
-* [Ethernet W5100 Sheild](http://www.amazon.com/gp/product/B00AXVX5D0?psc=1&redirect=true&ref_=oh_aui_search_detailpage)
+* [Ethernet W5100 Shield](http://www.amazon.com/gp/product/B00AXVX5D0?psc=1&redirect=true&ref_=oh_aui_search_detailpage)
 * [DHT11 Keyes Board](http://www.dxsoul.com/product/arduino-digital-temperature-humidity-sensor-module-901121350#.VosnjJMrLfC)
 
 ## What is an Arduino
