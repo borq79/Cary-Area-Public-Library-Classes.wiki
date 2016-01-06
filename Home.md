@@ -23,7 +23,8 @@ An Arduino, which isn't running any operating system, can only run a single prog
 
 Obviously cost is a factor to consider as well. The Arduino tends to be cheaper than the Raspberry Pi, but it really depends upon the form-factor and configuration. There are several variants of each product.
 
-## Getting to Know your Arduino
+## Getting to Know your Arduino Uno
+The Arduino Uno runs on 5V, but accepts input from 6V to 20V, but 7V to 12V is recommended (I typically use a 9V battery for mobile applications).  
 
 ## Different Arduino Models
 [Arduino Product Line](https://www.arduino.cc/en/Main/Products)
@@ -36,10 +37,26 @@ There are two parts to the program (called a sketch) that you load onto the Ardu
 
 The setup() function is run once at the start of the program execution (e.g. when the Arduino is powered on or reset). It is used for global/static variable initialization, pin configuration/initialization, etc. 
 
-The loop() is called after setup() and loops over and over again until the Arduino is reset or powered off. If you simply have a program that has a blank loop(), the program counter of the Arduino will just keep looping forever doing absolutely nothing - except maybe heat up the small area around it.
+The loop() is called after setup() and loops over and over again until the Arduino is reset or powered off. If you simply have a program that has a blank loop(), the program counter of the Arduino will just keep looping forever doing absolutely nothing - except maybe heat up the small area around it. The loop() function is where most of the program logic resides.
 
 ## Memory Management
+The Arduino Uno has:
+* 32KB of Flash space (0.5 KB is allocated by the bootloader)
+* 2KB for SRAM
+* 1KB EEPROM
 
+The 1KB EEPROM (Electrically Erasable Programmable Read-Only Memory) is a non-volatile storage location that will survive between power cycles. It is typically not used for most applications.
+
+The 2KB of SRAM (Static Random Access Memory) is memory that is available during program execution. It is where (typically - see below) variables (integers, strings, etc) are stored during execution. Programs need to be written with this in mind as memory hungry applications will behave erratically. 
+
+The program space, or the space used to store the actual program object code (instructions) is 32KB of Flash. This space can also be used for variables/data using the PROGMEM keyword.
+
+Note that each time you compile or verify your program you are given the space usage at the bottom of the Arduino IDE:
+
+    Build options changed, rebuilding all
+    Sketch uses 20,768 bytes (64%) of program storage space. Maximum is 32,256 bytes.
+    Global variables use 1,040 bytes (50%) of dynamic memory, leaving 1,008 bytes for local variables. Maximum is 2,048 bytes.
+ 
 ### Global and Local Variable Space
 
 ## Hello World
