@@ -56,12 +56,82 @@ Note that each time you compile or verify your program you are given the space u
     Build options changed, rebuilding all
     Sketch uses 20,768 bytes (64%) of program storage space. Maximum is 32,256 bytes.
     Global variables use 1,040 bytes (50%) of dynamic memory, leaving 1,008 bytes for local variables. Maximum is 2,048 bytes.
+
+## Data Types and Variables
+
+## Operators
+
+## Arrays
  
-### Global and Local Variable Space
+## Global and Local Variable Space
+When writing a program you have the option to store the variable in global or local scope (where the variable can be seen). You typically want to limit a variable's scope only to where it is needed to avoid accidental corruption or updates to a variable. Limiting the scope and defining variables only once they are needed tends to greatly improve the readability of your program. 
+
+## Control Structures
+Most programs must make one or more decisions or run an operation more than once. Decisions and program flow alterations are done using one of several control structures.
+
+Conditionals are used to make decisions and read somewhat like a sentence:
+    if( didSomethingHappen() ) {
+        doSomething();
+    } else {
+        doSomethingElse();
+    }
+
+You can add multiple conditional branches together to make something a little more complex, or you can organize them using a switch statement. The following two structures have the same result:
+
+    if (i == 1) {
+        Serial.println("i is equal to 1");
+    } else if (i == 2) {
+        Serial.println("i is equal to 2");
+    } else {
+        Serial.println("i is neither 1 or 2");
+    }
+
+    switch(i) {
+        case 1:
+            Serial.println("i is equal to 1");
+            break;
+        case 2:
+            Serial.println("i is equal to 2");
+            break;
+        default:
+            Serial.println("i is neither 1 or 2");
+            break;
+    }
+
+If you need to iterate over an array or perform an operation more than once you typically do so with a loop. There are three standard types of loops: for, while, do-while.
+
+For loops are useful when you have a bounded loop that you need to run from a starting point to a known ending point.
+While loops run a body of code, indefinitely, until some condition is false.
+Do-While loops are similar to while loops except they are run at least once as the condition is evaluated at the end of the loop rather than the start of the loop (while and for evaluate before the conditional code body is executed)
+
+These three loops will print numbers 1 to 100:
+
+    for(int i = 1; i <= 100; i++) {
+        Serial.println(i);
+    }
+
+    int i = 1;
+    while (i <= 100) {
+        Serial.println(i);
+        i++;
+    }
+
+    int i = 1;
+    do {
+        Serial.println(i);
+        i++;
+    } while (i <= 100);
+
+See the [Arduino help](https://www.arduino.cc/en/Reference/HomePage) for more information on the structure and usage of various control structures, etc.
 
 ## Hello World
+[Example Hello World Sketch](https://github.com/borq79/capl-tweet-temp/blob/master/hello-world/hello-world/hello-world.ino)
 
-## Loops and Conditionals
+## Delay
+
+## I/O
+### Analog
+### Digital
 
 ## The DHT11 Temperature and Humidity Sensor
 [DHT11 Example Code on Github](https://github.com/adafruit/DHT-sensor-library/blob/master/examples/DHTtester/DHTtester.ino)
