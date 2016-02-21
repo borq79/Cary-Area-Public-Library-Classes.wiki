@@ -130,8 +130,17 @@ See the [Arduino help](https://www.arduino.cc/en/Reference/HomePage) for more in
 ## Delay
 
 ## I/O
+The Arduino has 6 analog input pins. They are connected to a 10-bit A/D converter to allow for 1024 (0-1023) values of resolution. There are 14 digital pins that can be either input or output. 6 of the digital pins can function as PWM output. 
+
+### Drive an LED
+[https://github.com/borq79/capl-tweet-temp/blob/master/leds/simple_blink.ino](Drive an LED)
+
 ### Analog
 ### Digital
+### PWM
+![PWM Duty Cycle](https://cdn.sparkfun.com/assets/f/9/c/8/a/512e869bce395fbc64000002.JPG)
+
+[https://github.com/borq79/capl-tweet-temp/blob/master/leds/pwm_fade.ino](Driving a PWM)
 
 ## The DHT11 Temperature and Humidity Sensor
 [DHT11 Example Code on Github](https://github.com/adafruit/DHT-sensor-library/blob/master/examples/DHTtester/DHTtester.ino)
@@ -148,4 +157,6 @@ See the [Arduino help](https://www.arduino.cc/en/Reference/HomePage) for more in
 [Arduino Twitter Application](http://arduino-tweet.appspot.com/)
 
 ## Putting it All Together
+[https://github.com/borq79/capl-tweet-temp/blob/master/temp-to-twitter/temp-to-twitter.ino](Send Temperature to Twitter)
+
 [Arduino String Library](https://www.arduino.cc/en/Reference/StringObject)
