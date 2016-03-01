@@ -1,1 +1,36 @@
 # Examples using an LED
+
+In the following examples you will learn how to drive an LED, blink and LED, and increase and decrease the brightness of the LED. 
+
+Before starting, it helps to understand the two different types of ways to drive the output pins on the Arduino. 
+
+### Digital Write
+The easiest of the two is using the built in function [digitalWrite()](https://www.arduino.cc/en/Reference/DigitalWrite). The [digitalWrite()](https://www.arduino.cc/en/Reference/DigitalWrite) function takes in two values, the pin number and the value (HIGH or LOW). The [digitalWrite()](https://www.arduino.cc/en/Reference/DigitalWrite) value is discrete and must be either HIGH (5V) or low (0V). This is useful if you simply wish to control if the LED is on or off (like in the blink example). 
+
+### Analog Write
+Turning the LED on and off is useful, however, if you wish to adjust the brightness of the LED you will need to use the [analogWrite()](https://www.arduino.cc/en/Reference/AnalogWrite) function. The Arduino [analogWrite()](https://www.arduino.cc/en/Reference/AnalogWrite) doesn't actually output an analog value but emulates an analog signal by configuring the pin as a PWM (Pulse Width Modulation). The [analogWrite()](https://www.arduino.cc/en/Reference/AnalogWrite) function also takes two values, the pin number and the 'analog' value (0-255). 0 Means the pin will output a wave form with a 0% duty cycle (or basically 0V). As you increase the number towards 255 the duty cycle increases towards 100% (effectively 5V). The following diagram illustrates how the duty cycle of the output changes the wave form.
+![PWM Duty Cycle](https://cdn.sparkfun.com/assets/f/9/c/8/a/512e869bce395fbc64000002.JPG)
+
+According to the documentation of [analogWrite()](https://www.arduino.cc/en/Reference/AnalogWrite), 'The PWM outputs generated on pins 5 and 6 will have higher-than-expected duty cycles. This is because of interactions with the [millis()](https://www.arduino.cc/en/Reference/Millis) and [delay()](https://www.arduino.cc/en/Reference/Delay) functions, which share the same internal timer used to generate those PWM outputs. This will be noticed mostly on low duty-cycle settings (e.g 0 - 10) and may result in a value of 0 not fully turning off the output on pins 5 and 6.'
+
+
+## Simple Circuit - Drive an LED
+This example is about as simple as you can get for the Arduino. You don't even need to write a program! You can just use the 5V Rail and the Ground (GND) pins for the LED. 
+
+### Wiring the Circuit
+This schematic shows you how to wire up the Arduino. Make sure to note the orientation of the Arduino in relation to the Breadboard. 
+
+[[https://github.com/borq79/Cary-Area-Public-Library-Classes/blob/master/leds/images/basic_led_wiring_diagram.png]]
+
+This photo shows an actual Arduino wired up for additional details on where the LED and resistor is placed. In these two examples you can see that the LED in the first image is much brighter. That is because the resistor value is lower than in the second photo below, where the resistance is much higher. 
+
+Lower Resistor Value
+[[https://github.com/borq79/Cary-Area-Public-Library-Classes/blob/master/leds/images/basic_led_wiring_photo_lower_resistence.jpg]]
+
+Higher Resistor Value
+[[https://github.com/borq79/Cary-Area-Public-Library-Classes/blob/master/leds/images/basic_led_wiring_photo_higher_resistence.jpg]]
+
+
+## Blink an LED at a Constant Rate
+
+## Slow pulsing of an LED Using the PWM
