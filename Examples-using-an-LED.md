@@ -18,7 +18,7 @@ According to the documentation of [analogWrite()](https://www.arduino.cc/en/Refe
 This example is about as simple as you can get for the Arduino. You don't even need to write a program! You can just use the 5V Rail and the Ground (GND) pins for the LED. 
 
 ### Wiring the Circuit
-This schematic shows you how to wire up the Arduino. Make sure to note the orientation of the Arduino in relation to the Breadboard. 
+This schematic shows you how to wire up the Arduino. Make sure to note the orientation of the Arduino in relation to the Breadboard. Also note that the Anode (positive) leg/post/pin of the LED is the longer leg/post/pin of the LED. Sometimes there is a flat side to the LED which helps denote the cathode (negative) leg/post/pin of the LED. You always want to attach the anode (positive) leg/post/pin of the LED to the power rail (5V) and the cathode to ground (GND). In all scenarios you will want to place a resistor in series with the LED to avoid damaging the LED and/or Arduino. The larger resistor you use the dimmer the LED will be. You can experiment with different resistor values and see how they change the LED brightness.
 
 [[https://github.com/borq79/Cary-Area-Public-Library-Classes/blob/master/leds/images/basic_led_wiring_diagram.png]]
 
@@ -30,7 +30,17 @@ Lower Resistor Value
 Higher Resistor Value
 [[https://github.com/borq79/Cary-Area-Public-Library-Classes/blob/master/leds/images/basic_led_wiring_photo_higher_resistence.jpg]]
 
-
 ## Blink an LED at a Constant Rate
+If you want to do something other than just turn the LED on when the Arduino has power, you will need to wire the circuit up a little different. This time you will use one of the digital pins as an output (remember the Arduino can configure some pins as input or output). When the LED anode post is wired to the digital output pin of the Arduino you can then control when the LED is on (pin is driven HIGH) and when the LED is off (pin is driven LOW). 
+
+### Wiring The Circuit
+This schematic shows you how to wire up the LED using a breadboard and the Arduino. Make sure to note the orientation of the Arduino in relation to the Breadboard. Similar to the circuit in the previous example you will want to place a resistor in series with the LED.
+
+[[https://github.com/borq79/Cary-Area-Public-Library-Classes/blob/master/leds/images/basic_led_wiring_diagram.png]]
+
+This photo shows an actual Arduino wired up for additional details on where the LED and resistor is placed. In these two examples you can see that the LED in the first image is much brighter. That is because the resistor value is lower than in the second photo below, where the resistance is much higher. 
+
+Lower Resistor Value
+[[https://github.com/borq79/Cary-Area-Public-Library-Classes/blob/master/leds/images/basic_led_wiring_photo_lower_resistence.jpg]]
 
 ## Slow pulsing of an LED Using the PWM
