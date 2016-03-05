@@ -47,4 +47,4 @@ This example is an amplified version of the previous example. Rather than drive 
 ### Wiring The Circuit
 This schematic shows you how to wire up the LEDs and Photoresistor using a breadboard and the Arduino. Make sure to note the orientation of the Arduino in relation to the Breadboard. Similar to the circuit in the previous example you will want to place a resistor in series with all the LEDs so they are not damaged.
 
-[[https://github.com/borq79/Cary-Area-Public-Library-Classes/blob/master/leds/images/simple_blink_led_wiring_digram.png]]
+[[https://github.com/borq79/Cary-Area-Public-Library-Classes/blob/master/photoresistors/images/photoresistor_nopcb_led_array_diagram.png]]
