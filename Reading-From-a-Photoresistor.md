@@ -13,8 +13,27 @@ Turning the LED on and off is useful, however, if you wish to adjust the brightn
 
 According to the documentation of [analogWrite()](https://www.arduino.cc/en/Reference/AnalogWrite), 'The PWM outputs generated on pins 5 and 6 will have higher-than-expected duty cycles. This is because of interactions with the [millis()](https://www.arduino.cc/en/Reference/Millis) and [delay()](https://www.arduino.cc/en/Reference/Delay) functions, which share the same internal timer used to generate those PWM outputs. This will be noticed mostly on low duty-cycle settings (e.g 0 - 10) and may result in a value of 0 not fully turning off the output on pins 5 and 6.'
 
+## Photoresistor
+A photoresistor is an electrical component that increases or decreases its resistance based upon how much light is hitting the photosensitive component. As the light that hits it increases, the resistance decreases. So when it is bright, the resistance is low. When it is dark, the resistance is high.
 
-## Simple Circuit - Drive an LED
+## Voltage Division
+Before you can really understand how these circuits work, it is best to understand how to determine the resistance of the photoresistor. The Arduino doesn't have a pin that allows you to plug it in and measure the resistance or current. What we have to do is create a voltage divider and measure the change in voltage across the photoresistor. 
+
+A voltage divider circuit looks as follows:
+
+![Voltage Divder](https://upload.wikimedia.org/wikipedia/commons/3/31/Impedance_voltage_divider.svg)
+
+We are interested in the Vout value in reference to Ground. This is where we will attach the A0 pin to in all the circuits below.
+
+If you leave Vin constant (5V) and R1 stays the same (e.g. 100 Ohms), but R2's value changes (e.g. the photoresistor) then Vout will also change. To understand the change of Vout, we need to know the voltage division function:
+
+![Voltage Division Function](https://upload.wikimedia.org/math/4/1/5/415e91d513b35ad4092e9c5eb59980f0.png)
+
+If we plot out this function given Vin is 5V and R1 is 100, Vout will change as follows:
+
+
+
+## Simple Circuit - Reflect the Intensity of Light via an LED
 This example is about as simple as you can get for the Arduino. You don't even need to write a program! You can just use the 5V Rail and the Ground (GND) pins for the LED. 
 
 ### Wiring the Circuit
