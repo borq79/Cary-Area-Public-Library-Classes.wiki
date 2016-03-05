@@ -152,4 +152,7 @@ The Arduino has 6 analog input pins. They are connected to a 10-bit A/D converte
 ## Putting it All Together
 [https://github.com/borq79/capl-tweet-temp/blob/master/temp-to-twitter/temp-to-twitter.ino](Send Temperature to Twitter)
 
+## How to Read From Photoresistors
+[[See different examples on how to read from photoresistors|Reading-From-a-Photoresistor]]
+
 [Arduino String Library](https://www.arduino.cc/en/Reference/StringObject)
