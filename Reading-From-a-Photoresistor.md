@@ -50,6 +50,10 @@ This schematic shows you how to wire up the Arduino. Make sure to note the orien
 
 [[https://github.com/borq79/Cary-Area-Public-Library-Classes/blob/master/photoresistors/images/photoresistor_nopcb_diagram.png]]
 
+### Programming the Arduino
+The following code is what you use to drive this circuit:
+[Photoresistor Example](https://github.com/borq79/Cary-Area-Public-Library-Classes/blob/master/photoresistors/pcb_photoresistor_example/pcb_photoresistor_example.ino)
+
 ## Build a Light Monitor out of an LED array
 This example is an amplified version of the previous example. Rather than drive just one LED, this example will drive a series of 5 LEDs. The LEDs are each attached to a different PWM so that as the light gets brighter we can vary the brightness of the LEDs. When the room is totally dark all 5 LEDs will be off. As the light increases the first LED will begin to get brighter until is 100%, then the second LED will start to increase, etc. until all 5 LEDs are bright. Since the input range is 0 - 1023 we have to divide the values up into 5 ranges. Each LED will have one of the smaller ranges assigned to it. 
 
@@ -57,3 +61,7 @@ This example is an amplified version of the previous example. Rather than drive 
 This schematic shows you how to wire up the LEDs and Photoresistor using a breadboard and the Arduino. Make sure to note the orientation of the Arduino in relation to the Breadboard. Similar to the circuit in the previous example you will want to place a resistor in series with all the LEDs so they are not damaged. In this example, use the 10K resistor in series with the photoresistor. 
 
 [[https://github.com/borq79/Cary-Area-Public-Library-Classes/blob/master/photoresistors/images/photoresistor_nopcb_led_array_diagram.png]]
+
+### Programming the Arduino
+The following code is what you use to drive this circuit:
+[Photoresistor LED Array Example](https://github.com/borq79/Cary-Area-Public-Library-Classes/blob/master/photoresistors/pcb_photoresistor_led_array_example/pcb_photoresistor_led_array_example.ino)
