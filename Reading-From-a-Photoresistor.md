@@ -1,5 +1,14 @@
 # Examples using an Photoresistors and LEDs
 
+## Parts List
+* Arudino Uno (any Rev should be fine, but diagrams are based on Rev 3)
+* 1 10K resistor
+* 5 1K resistors
+* 5 LEDs
+* [1 GM5539 5539 Photoresistor](http://www.amazon.com/Sensitive-Resistor-Photoresistor-Optoresistor-GM5539/dp/B00AQVYWA2)
+
+All except the photoresistor are available in the [Vilros Ultimate Starter Kit](https://www.vilros.com/ultimate-starter-kit.html)
+
 In the following examples you will learn how to read a simple photoresistor and a photoresistor that is part of an integrated PCB. These examples will drive LEDs. To see more about how to just work with the LEDs, please review 
 
 Before starting, it helps to understand the two different types of ways to drive the output pins on the Arduino. 
@@ -37,7 +46,7 @@ If we plot out this function given Vin is 5V and R1 is 100, Vout will change as 
 This example will drive an LED via the PWM to reflect the voltage across the photoresistor.
 
 ### Wiring the Circuit
-This schematic shows you how to wire up the Arduino. Make sure to note the orientation of the Arduino in relation to the Breadboard. Also note that the Anode (positive) leg/post/pin of the LED is the longer leg/post/pin of the LED. Sometimes there is a flat side to the LED which helps denote the cathode (negative) leg/post/pin of the LED. You always want to attach the anode (positive) leg/post/pin of the LED to the power rail (5V) and the cathode to ground (GND). In all scenarios you will want to place a resistor in series with the LED to avoid damaging the LED and/or Arduino. The larger resistor you use the dimmer the LED will be. You can experiment with different resistor values and see how they change the LED brightness.
+This schematic shows you how to wire up the Arduino. Make sure to note the orientation of the Arduino in relation to the Breadboard. Also note that the Anode (positive) leg/post/pin of the LED is the longer leg/post/pin of the LED. Sometimes there is a flat side to the LED which helps denote the cathode (negative) leg/post/pin of the LED. You always want to attach the anode (positive) leg/post/pin of the LED to the power rail (5V) and the cathode to ground (GND). In all scenarios you will want to place a resistor (the 1K) in series with the LED to avoid damaging the LED and/or Arduino. The larger resistor you use the dimmer the LED will be. You can experiment with different resistor values and see how they change the LED brightness. In this example, use the 10K resistor in series with the photoresistor. 
 
 [[https://github.com/borq79/Cary-Area-Public-Library-Classes/blob/master/photoresistors/images/photoresistor_nopcb_diagram.png]]
 
@@ -45,6 +54,6 @@ This schematic shows you how to wire up the Arduino. Make sure to note the orien
 This example is an amplified version of the previous example. Rather than drive just one LED, this example will drive a series of 5 LEDs. The LEDs are each attached to a different PWM so that as the light gets brighter we can vary the brightness of the LEDs. When the room is totally dark all 5 LEDs will be off. As the light increases the first LED will begin to get brighter until is 100%, then the second LED will start to increase, etc. until all 5 LEDs are bright. Since the input range is 0 - 1023 we have to divide the values up into 5 ranges. Each LED will have one of the smaller ranges assigned to it. 
 
 ### Wiring The Circuit
-This schematic shows you how to wire up the LEDs and Photoresistor using a breadboard and the Arduino. Make sure to note the orientation of the Arduino in relation to the Breadboard. Similar to the circuit in the previous example you will want to place a resistor in series with all the LEDs so they are not damaged.
+This schematic shows you how to wire up the LEDs and Photoresistor using a breadboard and the Arduino. Make sure to note the orientation of the Arduino in relation to the Breadboard. Similar to the circuit in the previous example you will want to place a resistor in series with all the LEDs so they are not damaged. In this example, use the 10K resistor in series with the photoresistor. 
 
 [[https://github.com/borq79/Cary-Area-Public-Library-Classes/blob/master/photoresistors/images/photoresistor_nopcb_led_array_diagram.png]]
