@@ -9,6 +9,8 @@
 
 All except the photoresistor are available in the [Vilros Ultimate Starter Kit](https://www.vilros.com/ultimate-starter-kit.html)
 
+In some of the examples, the 'module' version is referenced. In those scenarios, [this part is used](http://www.dxsoul.com/product/light-sensor-photoresistor-module-for-arduino-blue-901152409#.VtXI55MrLfD)
+
 In the following examples you will learn how to read a simple photoresistor and a photoresistor that is part of an integrated PCB. These examples will drive LEDs. To see more about how to just work with the LEDs, please review 
 
 Before starting, it helps to understand the two different types of ways to drive the output pins on the Arduino. 
